@@ -1,0 +1,19 @@
+Eunoia Aura — Static site template (Cozy / Warm)
+Files included:
+- index.html
+- product.html
+- styles.css
+- scripts.js
+- assets/hero.jpg
+- assets/prod1.jpg
+- assets/prod2.jpg
+
+How to use:
+1. Unzip the folder.
+2. Replace images inside assets/ with your real photos (keep filenames or update paths in HTML).
+3. Open index.html locally to preview.
+4. For live hosting upload the folder to any static host (Netlify, Vercel, GitHub Pages).
+
+If you want, I can:
+- Add more products directly into the template (send names, prices, descriptions & photos).
+- Create a zip with additional sample product pages.
